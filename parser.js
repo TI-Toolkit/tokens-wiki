@@ -505,7 +505,9 @@ for(let i = 0; i < 26; i++)
 
         if (manualOverrides[bytes]) {
             for (const [ what, override ] of Object.entries(manualOverrides[bytes])) {
-                if (typeof(json[bytes][what]) === 'undefined') {
+                if (what === 'inEditorOnly') {
+                    json[bytes].syntaxes.forEach(s => { s.inEditorOnly = override; });
+                } else if (typeof(json[bytes][what]) === 'undefined') {
                     json[bytes][what] = override;
                 } else if (typeof(override) === 'object') {
                     json[bytes][what].push(...override)

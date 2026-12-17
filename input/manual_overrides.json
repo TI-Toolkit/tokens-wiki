@@ -1,4 +1,10 @@
 {
+  "0xE7": {
+    "inEditorOnly": false
+  },
+  "0xE8": {
+    "inEditorOnly": false
+  },
   "0xBB0C": {
     "syntaxes": [
       {
@@ -19,5 +25,8 @@
         ]
       }
     ]
+  },
+  "0xBB53": {
+    "inEditorOnly": false
   }
 }
