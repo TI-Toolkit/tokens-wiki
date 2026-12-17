@@ -1,7 +1,7 @@
 # Catalog
 
 
-## A
+## <a name="A"></a>A
 
  * <a href="../tokens/0x40.md" title="0x40"> and </a>
  * <a href="../tokens/0xBB4F.md" title="0xBB4F">a+b𝑖</a>
@@ -17,14 +17,14 @@
  * <a href="../tokens/0x7E09.md" title="0x7E09">AxesOff</a>
  * <a href="../tokens/0x7E08.md" title="0x7E08">AxesOn </a>
 
-## B
+## <a name="B"></a>B
 
  * <a href="../tokens/0xBB02.md" title="0xBB02">bal(</a>
  * <a href="../tokens/0xBB16.md" title="0xBB16">binomcdf(</a>
  * <a href="../tokens/0xBB15.md" title="0xBB15">binompdf(</a>
  * <a href="../tokens/0x05.md" title="0x05">Boxplot</a>
 
-## C
+## <a name="C"></a>C
 
  * <a href="../tokens/0xA5.md" title="0xA5">Circle(</a>
  * <a href="../tokens/0xBB57.md" title="0xBB57">Clear Entries</a>
@@ -45,7 +45,7 @@
  * <a href="../tokens/0xBB14.md" title="0xBB14">𝐅cdf(</a>
  * <a href="../tokens/0xBB13.md" title="0xBB13">χ²cdf(</a>
 
-## D
+## <a name="D"></a>D
 
  * <a href="../tokens/0x02.md" title="0x02">►Dec</a>
  * <a href="../tokens/0x01.md" title="0x01">►DMS</a>
@@ -65,7 +65,7 @@
  * <a href="../tokens/0xA8.md" title="0xA8">DrawInv </a>
  * <a href="../tokens/0xDB.md" title="0xDB">DS<(</a>
 
-## E
+## <a name="E"></a>E
 
  * <a href="../tokens/0xBB06.md" title="0xBB06">►Eff(</a>
  * <a href="../tokens/0xD0.md" title="0xD0">Else</a>
@@ -78,7 +78,7 @@
  * <a href="../tokens/0xBB50.md" title="0xBB50">ExprOn</a>
  * <a href="../tokens/0x3B.md" title="0x3B">ᴇ</a>
 
-## F
+## <a name="F"></a>F
 
  * <a href="../tokens/0x03.md" title="0x03">►Frac</a>
  * <a href="../tokens/0xBB14.md" title="0xBB14">𝐅cdf(</a>
@@ -96,7 +96,7 @@
  * <a href="../tokens/0x75.md" title="0x75">Full</a>
  * <a href="../tokens/0x76.md" title="0x76">Func</a>
 
-## G
+## <a name="G"></a>G
 
  * <a href="../tokens/0xBBCE.md" title="0xBBCE">GarbageCollect</a>
  * <a href="../tokens/0xBB09.md" title="0xBB09">gcd(</a>
@@ -120,13 +120,13 @@
  * <a href="../tokens/0x7E0B.md" title="0x7E0B">GridOff</a>
  * <a href="../tokens/0xBBCB.md" title="0xBBCB">σ</a>
 
-## H
+## <a name="H"></a>H
 
  * <a href="../tokens/0xFC.md" title="0xFC">Histogram</a>
  * <a href="../tokens/0x74.md" title="0x74">Horiz</a>
  * <a href="../tokens/0xA6.md" title="0xA6">Horizontal </a>
 
-## I
+## <a name="I"></a>I
 
  * <a href="../tokens/0x2C.md" title="0x2C">𝑖</a>
  * <a href="../tokens/0xB4.md" title="0xB4">identity(</a>
@@ -143,7 +143,7 @@
  * <a href="../tokens/0xDA.md" title="0xDA">IS>(</a>
  * <a href="../tokens/0xBB04.md" title="0xBB04">ΣInt(</a>
 
-## L
+## <a name="L"></a>L
 
  * <a href="../tokens/0x7E0D.md" title="0x7E0D">LabelOff</a>
  * <a href="../tokens/0x7E0C.md" title="0x7E0C">LabelOn</a>
@@ -161,7 +161,7 @@
  * <a href="../tokens/0xBB33.md" title="0xBB33">Logistic </a>
  * <a href="../tokens/0x6232.md" title="0x6232">lower</a>
 
-## M
+## <a name="M"></a>M
 
  * <a href="../tokens/0x6213.md" title="0x6213">[Med]</a>
  * <a href="../tokens/0xBB39.md" title="0xBB39">Matr►list(</a>
@@ -173,7 +173,7 @@
  * <a href="../tokens/0x1A.md" title="0x1A">min(</a>
  * <a href="../tokens/0xBB5A.md" title="0xBB5A">ModBoxplot</a>
 
-## Misc
+## <a name="Misc"></a>Misc
 
  * <a href="../tokens/0x71.md" title="0x71">-</a>
  * <a href="../tokens/0x2B.md" title="0x2B">,</a>
@@ -218,7 +218,7 @@
  * <a href="../tokens/0xF1.md" title="0xF1">ˣ√</a>
  * <a href="../tokens/0xAC.md" title="0xAC">π</a>
 
-## N
+## <a name="N"></a>N
 
  * <a href="../tokens/0x95.md" title="0x95"> nCr </a>
  * <a href="../tokens/0x94.md" title="0x94"> nPr </a>
@@ -232,12 +232,12 @@
  * <a href="../tokens/0xB8.md" title="0xB8">not(</a>
  * <a href="../tokens/0xBB00.md" title="0xBB00">npv(</a>
 
-## O
+## <a name="O"></a>O
 
  * <a href="../tokens/0x3C.md" title="0x3C"> or </a>
  * <a href="../tokens/0xE0.md" title="0xE0">Output(</a>
 
-## P
+## <a name="P"></a>P
 
  * <a href="../tokens/0xBB30.md" title="0xBB30">►Polar</a>
  * <a href="../tokens/0xBB43.md" title="0xBB43">1-PropZInt(</a>
@@ -276,12 +276,12 @@
  * <a href="../tokens/0xBB03.md" title="0xBB03">ΣPrn(</a>
  * <a href="../tokens/0xBB1D.md" title="0xBB1D">χ²pdf(</a>
 
-## Q
+## <a name="Q"></a>Q
 
  * <a href="../tokens/0xF9.md" title="0xF9">QuadReg </a>
  * <a href="../tokens/0x2F.md" title="0x2F">QuartReg </a>
 
-## R
+## <a name="R"></a>R
 
  * <a href="../tokens/0x17.md" title="0x17">*row(</a>
  * <a href="../tokens/0x18.md" title="0x18">*row+(</a>
@@ -309,7 +309,7 @@
  * <a href="../tokens/0x15.md" title="0x15">rowSwap(</a>
  * <a href="../tokens/0xBB2E.md" title="0xBB2E">rref(</a>
 
-## S
+## <a name="S"></a>S
 
  * <a href="../tokens/0xBB47.md" title="0xBB47">2-Samp𝐅Test </a>
  * <a href="../tokens/0xBB49.md" title="0xBB49">2-SampTInt </a>
@@ -346,7 +346,7 @@
  * <a href="../tokens/0xBB0C.md" title="0xBB0C">sub(</a>
  * <a href="../tokens/0xB6.md" title="0xB6">sum(</a>
 
-## T
+## <a name="T"></a>T
 
  * <a href="../tokens/0xBB3C.md" title="0xBB3C">T-Test </a>
  * <a href="../tokens/0xC6.md" title="0xC6">tan(</a>
@@ -367,13 +367,13 @@
  * <a href="../tokens/0x84.md" title="0x84">Trace</a>
  * <a href="../tokens/0xBB40.md" title="0xBB40">χ²-Test(</a>
 
-## U
+## <a name="U"></a>U
 
  * <a href="../tokens/0xBB69.md" title="0xBB69">UnArchive </a>
  * <a href="../tokens/0x7E10.md" title="0x7E10">uvAxes</a>
  * <a href="../tokens/0x7E12.md" title="0x7E12">uwAxes</a>
 
-## V
+## <a name="V"></a>V
 
  * <a href="../tokens/0xF2.md" title="0xF2">1-Var Stats </a>
  * <a href="../tokens/0xF3.md" title="0xF3">2-Var Stats </a>
@@ -381,17 +381,17 @@
  * <a href="../tokens/0x9D.md" title="0x9D">Vertical </a>
  * <a href="../tokens/0x7E11.md" title="0x7E11">vwAxes</a>
 
-## W
+## <a name="W"></a>W
 
  * <a href="../tokens/0x7E0E.md" title="0x7E0E">Web</a>
  * <a href="../tokens/0xD1.md" title="0xD1">While </a>
 
-## X
+## <a name="X"></a>X
 
  * <a href="../tokens/0x3D.md" title="0x3D"> xor </a>
  * <a href="../tokens/0xFD.md" title="0xFD">xyLine</a>
 
-## Z
+## <a name="Z"></a>Z
 
  * <a href="../tokens/0xBB3B.md" title="0xBB3B">Z-Test(</a>
  * <a href="../tokens/0x88.md" title="0x88">ZBox</a>

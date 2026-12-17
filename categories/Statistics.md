@@ -1,7 +1,7 @@
 # Statistics
 
 
-## Distributions
+## <a name="Distributions"></a>Distributions
 
  * <a href="../tokens/0xBB10.md" title="0xBB10">normalcdf(</a>
  * <a href="../tokens/0xBB11.md" title="0xBB11">invNorm(</a>
@@ -23,7 +23,7 @@
  * <a href="../tokens/0xBB37.md" title="0xBB37">Shadeχ²(</a>
  * <a href="../tokens/0xBB38.md" title="0xBB38">Shade𝐅(</a>
 
-## EQ
+## <a name="EQ"></a>EQ
 
  * <a href="../tokens/0x6201.md" title="0x6201">RegEQ</a>
  * <a href="../tokens/0x6212.md" title="0x6212">[r]</a>
@@ -35,7 +35,7 @@
  * <a href="../tokens/0x6235.md" title="0x6235">r²</a>
  * <a href="../tokens/0x6236.md" title="0x6236">R²</a>
 
-## Operations
+## <a name="Operations"></a>Operations
 
  * <a href="../tokens/0x2E.md" title="0x2E">CubicReg </a>
  * <a href="../tokens/0x2F.md" title="0x2F">QuartReg </a>
@@ -69,7 +69,7 @@
  * <a href="../tokens/0xFA.md" title="0xFA">ClrList </a>
  * <a href="../tokens/0xFF.md" title="0xFF">LinReg(ax+b) </a>
 
-## Points
+## <a name="Points"></a>Points
 
  * <a href="../tokens/0x6213.md" title="0x6213">[Med]</a>
  * <a href="../tokens/0x6214.md" title="0x6214">Q₁</a>
@@ -81,7 +81,7 @@
  * <a href="../tokens/0x621F.md" title="0x621F">y₂</a>
  * <a href="../tokens/0x6220.md" title="0x6220">y₃</a>
 
-## Test
+## <a name="Test"></a>Test
 
  * <a href="../tokens/0x6222.md" title="0x6222">[p]</a>
  * <a href="../tokens/0x6223.md" title="0x6223">[z]</a>
@@ -103,7 +103,7 @@
  * <a href="../tokens/0x6233.md" title="0x6233">upper</a>
  * <a href="../tokens/0x6234.md" title="0x6234">[s]</a>
 
-## XY
+## <a name="XY"></a>XY
 
  * <a href="../tokens/0x6202.md" title="0x6202">n</a>
  * <a href="../tokens/0x6203.md" title="0x6203">x̄</a>
@@ -117,7 +117,7 @@
  * <a href="../tokens/0x620F.md" title="0x620F">[Sy]</a>
  * <a href="../tokens/0x6210.md" title="0x6210">σy</a>
 
-## Σ
+## <a name="Σ"></a>Σ
 
  * <a href="../tokens/0x6204.md" title="0x6204">Σx</a>
  * <a href="../tokens/0x6205.md" title="0x6205">Σx²</a>

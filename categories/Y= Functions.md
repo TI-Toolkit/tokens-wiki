@@ -1,7 +1,7 @@
 # Y= Functions
 
 
-## Function
+## <a name="Function"></a>Function
 
  * <a href="../tokens/0x5E10.md" title="0x5E10">Y₁</a>
  * <a href="../tokens/0x5E11.md" title="0x5E11">Y₂</a>
@@ -14,12 +14,12 @@
  * <a href="../tokens/0x5E18.md" title="0x5E18">Y₉</a>
  * <a href="../tokens/0x5E19.md" title="0x5E19">Y₀</a>
 
-## On/Off
+## <a name="On/Off"></a>On/Off
 
  * <a href="../tokens/0x96.md" title="0x96">FnOn </a>
  * <a href="../tokens/0x97.md" title="0x97">FnOff </a>
 
-## Parametric
+## <a name="Parametric"></a>Parametric
 
  * <a href="../tokens/0x5E20.md" title="0x5E20">X₁ᴛ</a>
  * <a href="../tokens/0x5E21.md" title="0x5E21">Y₁ᴛ</a>
@@ -34,7 +34,7 @@
  * <a href="../tokens/0x5E2A.md" title="0x5E2A">X₆ᴛ</a>
  * <a href="../tokens/0x5E2B.md" title="0x5E2B">Y₆ᴛ</a>
 
-## Polar
+## <a name="Polar"></a>Polar
 
  * <a href="../tokens/0x5E40.md" title="0x5E40">r₁</a>
  * <a href="../tokens/0x5E41.md" title="0x5E41">r₂</a>

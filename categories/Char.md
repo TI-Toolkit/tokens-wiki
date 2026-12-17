@@ -1,7 +1,7 @@
 # Char
 
 
-## Digits
+## <a name="Digits"></a>Digits
 
  * <a href="../tokens/0x30.md" title="0x30">0</a>
  * <a href="../tokens/0x31.md" title="0x31">1</a>
@@ -24,7 +24,7 @@
  * <a href="../tokens/0xBBE8.md" title="0xBBE8">₈</a>
  * <a href="../tokens/0xBBE9.md" title="0xBBE9">₉</a>
 
-## Greek
+## <a name="Greek"></a>Greek
 
  * <a href="../tokens/0x5B.md" title="0x5B">θ</a>
  * <a href="../tokens/0xAC.md" title="0xAC">π</a>
@@ -43,7 +43,7 @@
  * <a href="../tokens/0xBBAE.md" title="0xBBAE">χ</a>
  * <a href="../tokens/0xBBCC.md" title="0xBBCC">τ</a>
 
-## International
+## <a name="International"></a>International
 
  * <a href="../tokens/0xBB6E.md" title="0xBB6E">Á</a>
  * <a href="../tokens/0xBB6F.md" title="0xBB6F">À</a>
@@ -94,7 +94,7 @@
  * <a href="../tokens/0xBB9D.md" title="0xBB9D">¿</a>
  * <a href="../tokens/0xBB9E.md" title="0xBB9E">¡</a>
 
-## Letters
+## <a name="Letters"></a>Letters
 
  * <a href="../tokens/0x41.md" title="0x41">A</a>
  * <a href="../tokens/0x42.md" title="0x42">B</a>
@@ -152,7 +152,7 @@
  * <a href="../tokens/0xBBC9.md" title="0xBBC9">y</a>
  * <a href="../tokens/0xBBCA.md" title="0xBBCA">z</a>
 
-## Other
+## <a name="Other"></a>Other
 
  * <a href="../tokens/0x06.md" title="0x06">[</a>
  * <a href="../tokens/0x07.md" title="0x07">]</a>

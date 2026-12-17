@@ -1,7 +1,7 @@
 # Program
 
 
-## Control
+## <a name="Control"></a>Control
 
  * <a href="../tokens/0x5F.md" title="0x5F">prgm</a>
  * <a href="../tokens/0xBB45.md" title="0xBB45">GraphStyle(</a>
@@ -22,7 +22,7 @@
  * <a href="../tokens/0xDB.md" title="0xDB">DS<(</a>
  * <a href="../tokens/0xE6.md" title="0xE6">Menu(</a>
 
-## I/O
+## <a name="I/O"></a>I/O
 
  * <a href="../tokens/0xAD.md" title="0xAD">getKey</a>
  * <a href="../tokens/0xBB53.md" title="0xBB53">GetCalc(</a>

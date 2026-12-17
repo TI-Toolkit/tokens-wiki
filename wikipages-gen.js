@@ -264,7 +264,7 @@ for (const [ cat, entries ] of Object.entries(pagesByCat).sort((a, b) => a[0].lo
             }
         } else if (typeof(val) === 'object') {
             const subCat = subCatOrBytes;
-            catPage += `\n## ${subCat}\n\n`;
+            catPage += `\n## <a name="${subCat}"></a>${subCat}\n\n`;
             for (const [ bytes, tokName ] of Object.entries(val).sort((a, b) => a[cat === 'Catalog' ? 1 : 0].localeCompare(b[cat === 'Catalog' ? 1 : 0]))) {
                 if (fs.existsSync(`./output/wikipages/tokens/${bytes}.md`)) {
                     catPage += ` * <a href="../tokens/${bytes}.md" title="${bytes}">${tokName || ('<i>( '+bytes+' )</i>')}</a>\n`;

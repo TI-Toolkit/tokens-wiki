@@ -1,7 +1,7 @@
 # Matrix
 
 
-## Math
+## <a name="Math"></a>Math
 
  * <a href="../tokens/0x14.md" title="0x14">augment(</a>
  * <a href="../tokens/0x15.md" title="0x15">rowSwap(</a>
@@ -15,7 +15,7 @@
  * <a href="../tokens/0xBB2E.md" title="0xBB2E">rref(</a>
  * <a href="../tokens/0xE2.md" title="0xE2">Fill(</a>
 
-## Names
+## <a name="Names"></a>Names
 
  * <a href="../tokens/0x5C00.md" title="0x5C00">[A]</a>
  * <a href="../tokens/0x5C01.md" title="0x5C01">[B]</a>

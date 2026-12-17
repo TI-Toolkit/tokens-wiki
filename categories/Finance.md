@@ -1,7 +1,7 @@
 # Finance
 
 
-## Calc
+## <a name="Calc"></a>Calc
 
  * <a href="../tokens/0xBB00.md" title="0xBB00">npv(</a>
  * <a href="../tokens/0xBB01.md" title="0xBB01">irr(</a>
@@ -19,7 +19,7 @@
  * <a href="../tokens/0xBB4B.md" title="0xBB4B">Pmt_End</a>
  * <a href="../tokens/0xBB4C.md" title="0xBB4C">Pmt_Bgn</a>
 
-## Vars
+## <a name="Vars"></a>Vars
 
  * <a href="../tokens/0x623B.md" title="0x623B">[errorSS]</a>
  * <a href="../tokens/0x632C.md" title="0x632C">I%</a>

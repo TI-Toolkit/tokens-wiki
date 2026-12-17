@@ -1,7 +1,7 @@
 # Variables
 
 
-## GDB
+## <a name="GDB"></a>GDB
 
  * <a href="../tokens/0x6100.md" title="0x6100">GDB1</a>
  * <a href="../tokens/0x6101.md" title="0x6101">GDB2</a>
@@ -14,7 +14,7 @@
  * <a href="../tokens/0x6108.md" title="0x6108">GDB9</a>
  * <a href="../tokens/0x6109.md" title="0x6109">GDB0</a>
 
-## Images
+## <a name="Images"></a>Images
 
  * <a href="../tokens/0xEF50.md" title="0xEF50">Image1</a>
  * <a href="../tokens/0xEF51.md" title="0xEF51">Image2</a>
@@ -27,7 +27,7 @@
  * <a href="../tokens/0xEF58.md" title="0xEF58">Image9</a>
  * <a href="../tokens/0xEF59.md" title="0xEF59">Image0</a>
 
-## Pictures
+## <a name="Pictures"></a>Pictures
 
  * <a href="../tokens/0x6000.md" title="0x6000">Pic1</a>
  * <a href="../tokens/0x6001.md" title="0x6001">Pic2</a>
@@ -40,7 +40,7 @@
  * <a href="../tokens/0x6008.md" title="0x6008">Pic9</a>
  * <a href="../tokens/0x6009.md" title="0x6009">Pic0</a>
 
-## Sequences
+## <a name="Sequences"></a>Sequences
 
  * <a href="../tokens/0xEF82.md" title="0xEF82">u(𝑛-2)</a>
  * <a href="../tokens/0xEF83.md" title="0xEF83">v(𝑛-2)</a>
@@ -55,7 +55,7 @@
  * <a href="../tokens/0xEF8C.md" title="0xEF8C">v(𝑛+1)</a>
  * <a href="../tokens/0xEF8D.md" title="0xEF8D">w(𝑛+1)</a>
 
-## String
+## <a name="String"></a>String
 
  * <a href="../tokens/0xAA00.md" title="0xAA00">Str1</a>
  * <a href="../tokens/0xAA01.md" title="0xAA01">Str2</a>
@@ -68,13 +68,13 @@
  * <a href="../tokens/0xAA08.md" title="0xAA08">Str9</a>
  * <a href="../tokens/0xAA09.md" title="0xAA09">Str0</a>
 
-## Table
+## <a name="Table"></a>Table
 
  * <a href="../tokens/0x631A.md" title="0x631A">TblStart</a>
  * <a href="../tokens/0x6321.md" title="0x6321">∆Tbl</a>
  * <a href="../tokens/0x632A.md" title="0x632A">TblInput</a>
 
-## Window ➤ T/θ
+## <a name="Window ➤ T/θ"></a>Window ➤ T/θ
 
  * <a href="../tokens/0x630E.md" title="0x630E">Tmin</a>
  * <a href="../tokens/0x630F.md" title="0x630F">Tmax</a>
@@ -83,7 +83,7 @@
  * <a href="../tokens/0x6322.md" title="0x6322">Tstep</a>
  * <a href="../tokens/0x6323.md" title="0x6323">θstep</a>
 
-## Window ➤ U/V/W
+## <a name="Window ➤ U/V/W"></a>Window ➤ U/V/W
 
  * <a href="../tokens/0x6304.md" title="0x6304">u(𝑛Min)</a>
  * <a href="../tokens/0x6305.md" title="0x6305">v(𝑛Min)</a>
@@ -93,7 +93,7 @@
  * <a href="../tokens/0x6332.md" title="0x6332">w(𝑛Min)</a>
  * <a href="../tokens/0x6334.md" title="0x6334">PlotStep</a>
 
-## Window ➤ X/Y
+## <a name="Window ➤ X/Y"></a>Window ➤ X/Y
 
  * <a href="../tokens/0x6302.md" title="0x6302">Xscl</a>
  * <a href="../tokens/0x6303.md" title="0x6303">Yscl</a>
@@ -104,7 +104,7 @@
  * <a href="../tokens/0x6326.md" title="0x6326">∆X</a>
  * <a href="../tokens/0x6327.md" title="0x6327">∆Y</a>
 
-## Zoom
+## <a name="Zoom"></a>Zoom
 
  * <a href="../tokens/0x6300.md" title="0x6300">ZXscl</a>
  * <a href="../tokens/0x6301.md" title="0x6301">ZYscl</a>

@@ -1,7 +1,7 @@
 # Math
 
 
-## Complex
+## <a name="Complex"></a>Complex
 
  * <a href="../tokens/0xBB25.md" title="0xBB25">conj(</a>
  * <a href="../tokens/0xBB26.md" title="0xBB26">real(</a>
@@ -10,7 +10,7 @@
  * <a href="../tokens/0xBB2F.md" title="0xBB2F">►Rect</a>
  * <a href="../tokens/0xBB30.md" title="0xBB30">►Polar</a>
 
-## Math
+## <a name="Math"></a>Math
 
  * <a href="../tokens/0x02.md" title="0x02">►Dec</a>
  * <a href="../tokens/0x03.md" title="0x03">►Frac</a>
@@ -26,7 +26,7 @@
  * <a href="../tokens/0xC0.md" title="0xC0">log(</a>
  * <a href="../tokens/0xC1.md" title="0xC1">₁₀^(</a>
 
-## Number
+## <a name="Number"></a>Number
 
  * <a href="../tokens/0x12.md" title="0x12">round(</a>
  * <a href="../tokens/0x19.md" title="0x19">max(</a>
@@ -38,7 +38,7 @@
  * <a href="../tokens/0xBB08.md" title="0xBB08">lcm(</a>
  * <a href="../tokens/0xBB09.md" title="0xBB09">gcd(</a>
 
-## Probability
+## <a name="Probability"></a>Probability
 
  * <a href="../tokens/0x94.md" title="0x94"> nPr </a>
  * <a href="../tokens/0x95.md" title="0x95"> nCr </a>

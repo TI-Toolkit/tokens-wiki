@@ -1,7 +1,7 @@
 # Drawing
 
 
-## Colors
+## <a name="Colors"></a>Colors
 
  * <a href="../tokens/0xEF41.md" title="0xEF41">BLUE</a>
  * <a href="../tokens/0xEF42.md" title="0xEF42">RED</a>
@@ -19,7 +19,7 @@
  * <a href="../tokens/0xEF4E.md" title="0xEF4E">GRAY</a>
  * <a href="../tokens/0xEF4F.md" title="0xEF4F">DARKGRAY</a>
 
-## Commands
+## <a name="Commands"></a>Commands
 
  * <a href="../tokens/0x13.md" title="0x13">pxl-Test(</a>
  * <a href="../tokens/0x85.md" title="0x85">ClrDraw</a>
