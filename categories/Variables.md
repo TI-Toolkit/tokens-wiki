@@ -71,15 +71,15 @@
 ## <a name="Table"></a>Table
 
  * <a href="../tokens/0x631A.md" title="0x631A">TblStart</a>
- * <a href="../tokens/0x6321.md" title="0x6321">∆Tbl</a>
+ * <a href="../tokens/0x6321.md" title="0x6321">ΔTbl</a>
  * <a href="../tokens/0x632A.md" title="0x632A">TblInput</a>
 
 ## <a name="Window ➤ T/θ"></a>Window ➤ T/θ
 
  * <a href="../tokens/0x630E.md" title="0x630E">Tmin</a>
  * <a href="../tokens/0x630F.md" title="0x630F">Tmax</a>
- * <a href="../tokens/0x6310.md" title="0x6310">θMin</a>
- * <a href="../tokens/0x6311.md" title="0x6311">θMax</a>
+ * <a href="../tokens/0x6310.md" title="0x6310">θmin</a>
+ * <a href="../tokens/0x6311.md" title="0x6311">θmax</a>
  * <a href="../tokens/0x6322.md" title="0x6322">Tstep</a>
  * <a href="../tokens/0x6323.md" title="0x6323">θstep</a>
 
@@ -101,8 +101,8 @@
  * <a href="../tokens/0x630B.md" title="0x630B">Xmax</a>
  * <a href="../tokens/0x630C.md" title="0x630C">Ymin</a>
  * <a href="../tokens/0x630D.md" title="0x630D">Ymax</a>
- * <a href="../tokens/0x6326.md" title="0x6326">∆X</a>
- * <a href="../tokens/0x6327.md" title="0x6327">∆Y</a>
+ * <a href="../tokens/0x6326.md" title="0x6326">ΔX</a>
+ * <a href="../tokens/0x6327.md" title="0x6327">ΔY</a>
 
 ## <a name="Zoom"></a>Zoom
 

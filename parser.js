@@ -44,7 +44,7 @@ try {
          const data = {
             bytes: `0x${tok['Byte 1'].padStart(2, '0')}${tok['Byte 2'].length ? tok['Byte 2'].padStart(2, '0') : ''}`,
             enName: tok['Readable Name'],
-            frName: tok['Readable Name (FR)'],
+            frName: tok['Readable Name (FR)'].replaceAll('𝐅', '𝙵'),
             type: tok.Type?.toLowerCase() ?? '',
             comment: tok.Comments,
         };
@@ -117,13 +117,28 @@ const mergeInfoFromDict = function(entry, dictMatch, overwriteType) {
     return [ entry.name, dictMatch.__tag ];
 }
 
-const mergeSinceUntilFromTkXML = function(entry, match, enName) {
+const mergeInfoFromTkXML = function(entry, match) {
+    const latest = match.at(-1);
+    if (entry.name !== latest.enName) {
+        if (entry.localizations.FR === entry.name) {
+            entry.localizations.FR = latest.enName;
+        }
+        for (const info of entry.syntaxes) {
+            if (info.syntax === entry.name) {
+                info.syntax = latest.enName;
+            }
+        }
+        entry.name = latest.enName;
+    }
+    if (latest.enAccessible !== entry.name) {
+        entry.accessibleName = latest.enAccessible;
+    }
+    entry.nameVariants = latest.enVariants;
+
     for (const tok of match) {
         for (const which of ['since', 'until']) {
             for (const [model, ver] of Object.entries(tok[which] ?? [])) {
-                const cleanedName = tok.enName.replace(/^\[(.{2,})\]$/g, '$1');
-                const nameIsDifferent = (tok.enName !== enName && tok.enAccessible !== enName && cleanedName !== enName);
-                (entry[which] ??= {})[model] = ver + (nameIsDifferent ? `|${cleanedName}` : '');
+                (entry[which] ??= {})[model] = ver + (tok.enName !== entry.name ? `|${tok.enName}` : '');
             }
         }
     }
@@ -198,7 +213,7 @@ const fontReplacements = {
         '¿':'【sto→】',
     },
     ti84KeySymbols_Other: {
-        "â":"ᴇ", "Û":"𝐅", "Ü":"𝐅", "Ù":"ʟ", "ä":"*", "æ":"I%", "Ú":"𝗡", "!":"→",'Í':'【enter】'
+        "â":"ᴇ", "Û":"𝙵", "Ü":"𝙵", "Ù":"ʟ", "ä":"*", "æ":"I%", "Ú":"𝗡", "!":"→",'Í':'【enter】'
     },
     ICOMsymbols: {
         "3":"◄", "4":"►", "3 4":"◄►", "G":"Σ", "q":"θ", "c":"χ", "L":"-", "@":"Δ", "H":"ε", "m":"μ", "s":"σ", "v":"x̄", "":"≠", "":"≤"
@@ -264,7 +279,7 @@ for(let i = 0; i < 26; i++)
             }
 
             // Some special cases... :-|
-            name = name.replace(/(^:|\)$)/, '').replaceAll('/','⁄');
+            name = name.replace(/(^:|\)$)/, '').replaceAll('/','⁄').replaceAll('𝙵', '𝐅'); // CSV and dictionary spelling
             if      (name === '1-VarStats') { name = '1-Var Stats'; }
             else if (name === '2-VarStats') { name = '2-Var Stats'; }
             else if (name === 'Store →')    { name = '→'; }
@@ -476,17 +491,6 @@ for(let i = 0; i < 26; i++)
                 }
             }
 
-            if (tkXML[bytes]) {
-                const lastTkData = tkXML[bytes][tkXML[bytes].length - 1];
-                if (lastTkData.enAccessible && tokenEntry.name !== lastTkData.enAccessible) {
-                    tokenEntry.accessibleName = lastTkData.enAccessible;
-                }
-                if (lastTkData.enVariants) {
-                    tokenEntry.nameVariants = lastTkData.enVariants;
-                }
-                mergeSinceUntilFromTkXML(tokenEntry, tkXML[bytes], name);
-            }
-
             if (comment && comment.startsWith('Alias')) {
                 tokenEntry.isAlias = true;
             }
@@ -553,17 +557,6 @@ for (let [ bytes, { enName, frName, type, comment } ] of Object.entries(csv_from
         isAlias: (comment && comment.startsWith('Alias')) ? true : undefined,
     };
 
-    if (tkXML[bytes]) {
-        const lastTkData = tkXML[bytes][tkXML[bytes].length - 1];
-        if (lastTkData.enAccessible && entry.name !== lastTkData.enAccessible) {
-            entry.accessibleName = lastTkData.enAccessible;
-        }
-        if (lastTkData.enVariants) {
-            entry.nameVariants = lastTkData.enVariants;
-        }
-        mergeSinceUntilFromTkXML(entry, tkXML[bytes], enName);
-    }
-
     if (dict_fromBytes[bytes]) {
         // console.log(`DICT handled: ${bytes} = ${enName}`)
         mergeInfoFromDict(entry, dict_fromBytes[bytes], false)
@@ -601,6 +594,13 @@ for (let [ bytes, { enName, frName, type, comment } ] of Object.entries(csv_from
     }
 
     json[bytes] = entry;
+}
+
+// Look up by original name before using display name
+for (const [bytes, entry] of Object.entries(json)) {
+    if (tkXML[bytes]) {
+        mergeInfoFromTkXML(entry, tkXML[bytes]);
+    }
 }
 
 fs.writeFileSync('output/TI-84_Plus_CE_catalog-tokens.json', JSON.stringify(json, null, 2));

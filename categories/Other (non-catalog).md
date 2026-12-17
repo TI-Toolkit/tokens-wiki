@@ -12,11 +12,11 @@
 ## <a name="Other"></a>Other
 
  * <a href="../tokens/0x00.md" title="0x00"><i>( 0x00 )</i></a>
- * <a href="../tokens/0x6237.md" title="0x6237">[factordf]</a>
- * <a href="../tokens/0x6238.md" title="0x6238">[factorSS]</a>
- * <a href="../tokens/0x6239.md" title="0x6239">[factorMS]</a>
- * <a href="../tokens/0x623A.md" title="0x623A">[errordf]</a>
- * <a href="../tokens/0x623C.md" title="0x623C">[errorMS]</a>
+ * <a href="../tokens/0x6237.md" title="0x6237">df</a>
+ * <a href="../tokens/0x6238.md" title="0x6238">SS</a>
+ * <a href="../tokens/0x6239.md" title="0x6239">MS</a>
+ * <a href="../tokens/0x623A.md" title="0x623A">df</a>
+ * <a href="../tokens/0x623C.md" title="0x623C">MS</a>
  * <a href="../tokens/0x6306.md" title="0x6306">U𝑛-₁</a>
  * <a href="../tokens/0x6307.md" title="0x6307">V𝑛-₁</a>
  * <a href="../tokens/0x6308.md" title="0x6308">Zu(𝑛Min)</a>
@@ -36,7 +36,7 @@
  * <a href="../tokens/0x7E.md" title="0x7E">Graph Format</a>
  * <a href="../tokens/0x91.md" title="0x91">PrintScreen</a>
  * <a href="../tokens/0xAA.md" title="0xAA">VARSTRING</a>
- * <a href="../tokens/0xBBA7.md" title="0xBBA7">|π</a>
+ * <a href="../tokens/0xBBA7.md" title="0xBBA7">π</a>
  * <a href="../tokens/0xBBEA.md" title="0xBBEA">₁₀</a>
  * <a href="../tokens/0xEF36.md" title="0xEF36">CLASSIC</a>
  * <a href="../tokens/0xEF3D.md" title="0xEF3D">FRAC-APPROX</a>

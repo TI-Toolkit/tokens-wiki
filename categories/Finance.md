@@ -21,11 +21,11 @@
 
 ## <a name="Vars"></a>Vars
 
- * <a href="../tokens/0x623B.md" title="0x623B">[errorSS]</a>
+ * <a href="../tokens/0x623B.md" title="0x623B">SS</a>
  * <a href="../tokens/0x632C.md" title="0x632C">I%</a>
  * <a href="../tokens/0x632D.md" title="0x632D">PV</a>
  * <a href="../tokens/0x632E.md" title="0x632E">PMT</a>
  * <a href="../tokens/0x632F.md" title="0x632F">FV</a>
- * <a href="../tokens/0x6330.md" title="0x6330">|P/Y</a>
- * <a href="../tokens/0x6331.md" title="0x6331">|C/Y</a>
+ * <a href="../tokens/0x6330.md" title="0x6330">P/Y</a>
+ * <a href="../tokens/0x6331.md" title="0x6331">C/Y</a>
 

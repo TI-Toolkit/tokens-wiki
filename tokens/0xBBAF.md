@@ -2,9 +2,9 @@
 |---------------|-------|
 | Hex Value     | `$BBAF`|
 | Categories    | <ul><li>[Char](<../categories/Char.md>) > [Other](<../categories/Char.md#Other>)</li></ul> |
-| Localizations | <ul><li><b>FR</b>: `𝐅`</li></ul> |
+| Localizations | <ul><li><b>FR</b>: `𝙵`</li></ul> |
 
-# `𝐅`
+# `𝙵`
 
 ## Overview
 
@@ -12,7 +12,7 @@
 
 
 ## Syntax
-`𝐅`
+`𝙵`
 
 <hr>
 

@@ -2986,7 +2986,7 @@
     }
   },
   "0xBB14": {
-    "name": "𝐅cdf(",
+    "name": "𝙵cdf(",
     "accessibleName": "Fcdf(",
     "nameVariants": [
       "𝐅cdf("
@@ -2999,10 +2999,10 @@
     ],
     "syntaxes": [
       {
-        "syntax": "𝐅cdf(lowerbound,upperbound,numerator df,denominator df)",
+        "syntax": "𝙵cdf(lowerbound,upperbound,numerator df,denominator df)",
         "arguments": [
           [
-            "𝐅",
+            "𝙵",
             "",
             false
           ],
@@ -3027,7 +3027,7 @@
             false
           ]
         ],
-        "description": "Computes the 𝐅 distribution probability between `lowerbound `and `upperbound` for the specified `numerator df` (degrees of freedom) and `denominator df`.",
+        "description": "Computes the 𝙵 distribution probability between `lowerbound `and `upperbound` for the specified `numerator df` (degrees of freedom) and `denominator df`.",
         "inEditorOnly": false,
         "location": [
           "【2nd】",
@@ -3038,10 +3038,10 @@
       }
     ],
     "localizations": {
-      "FR": "𝐅FRép("
+      "FR": "𝙵FRép("
     },
     "since": {
-      "TI-83": "0.01013|𝙵cdf("
+      "TI-83": "0.01013"
     }
   },
   "0xEF31": {
@@ -3536,7 +3536,7 @@
     }
   },
   "0xBB1E": {
-    "name": "𝐅pdf(",
+    "name": "𝙵pdf(",
     "accessibleName": "Fpdf(",
     "nameVariants": [
       "𝐅pdf("
@@ -3549,10 +3549,10 @@
     ],
     "syntaxes": [
       {
-        "syntax": "𝐅pdf(x,numerator df,denominator df)",
+        "syntax": "𝙵pdf(x,numerator df,denominator df)",
         "arguments": [
           [
-            "𝐅",
+            "𝙵",
             "",
             false
           ],
@@ -3572,7 +3572,7 @@
             false
           ]
         ],
-        "description": "Computes the 𝐅 distribution probability between `lowerbound `and `upperbound` for the specified `numerator df` (degrees of freedom) and `denominator df`.",
+        "description": "Computes the 𝙵 distribution probability between `lowerbound `and `upperbound` for the specified `numerator df` (degrees of freedom) and `denominator df`.",
         "inEditorOnly": false,
         "location": [
           "【2nd】",
@@ -3583,10 +3583,10 @@
       }
     ],
     "localizations": {
-      "FR": "𝐅fdp("
+      "FR": "𝙵fdp("
     },
     "since": {
-      "TI-83": "0.01013|𝙵pdf("
+      "TI-83": "0.01013"
     }
   },
   "0x03": {
@@ -9994,7 +9994,7 @@
     }
   },
   "0xBB47": {
-    "name": "2-Samp𝐅Test ",
+    "name": "2-Samp𝙵Test ",
     "accessibleName": "2-SampFTest ",
     "nameVariants": [
       "2-Samp𝐅Test "
@@ -10006,10 +10006,10 @@
     ],
     "syntaxes": [
       {
-        "syntax": "2-Samp𝐅Test[listname1,listname2,freqlist1,freqlist2,alternative,drawflag,color#]",
+        "syntax": "2-Samp𝙵Test[listname1,listname2,freqlist1,freqlist2,alternative,drawflag,color#]",
         "arguments": [
           [
-            "𝐅",
+            "𝙵",
             "",
             true
           ],
@@ -10049,7 +10049,7 @@
             true
           ]
         ],
-        "description": "Performs a two-sample 𝐅 test. `alternative`=-`1` is `<`; `alternative`=`0` is ≠; `alternative`=`1` is `>`. `drawflag`=`1` draws results; `drawflag`=`0` calculates results.\nColor#: 10 - 24 or color name pasted from [vars] COLOR.",
+        "description": "Performs a two-sample 𝙵 test. `alternative`=-`1` is `<`; `alternative`=`0` is ≠; `alternative`=`1` is `>`. `drawflag`=`1` draws results; `drawflag`=`0` calculates results.\nColor#: 10 - 24 or color name pasted from [vars] COLOR.",
         "inEditorOnly": true,
         "location": [
           "【stat】",
@@ -10059,10 +10059,10 @@
         ]
       },
       {
-        "syntax": "2-Samp𝐅TestSx1,n1,Sx2,n2[,alternative,drawflag,color#]",
+        "syntax": "2-Samp𝙵TestSx1,n1,Sx2,n2[,alternative,drawflag,color#]",
         "arguments": [
           [
-            "𝐅",
+            "𝙵",
             "",
             false
           ],
@@ -10102,7 +10102,7 @@
             true
           ]
         ],
-        "description": "Performs a two-sample 𝐅 test. `alternative`=-`1` is `<`; `alternative`=`0` is ≠; `alternative`=`1` is `>`. `drawflag`=`1` draws results; `drawflag`=`0` calculates results.\nColor#: 10 - 24 or color name pasted from [vars] COLOR.",
+        "description": "Performs a two-sample 𝙵 test. `alternative`=-`1` is `<`; `alternative`=`0` is ≠; `alternative`=`1` is `>`. `drawflag`=`1` draws results; `drawflag`=`0` calculates results.\nColor#: 10 - 24 or color name pasted from [vars] COLOR.",
         "inEditorOnly": true,
         "location": [
           "【stat】",
@@ -10113,10 +10113,10 @@
       }
     ],
     "localizations": {
-      "FR": "2-Comp𝐅Test( "
+      "FR": "2-Comp𝙵Test( "
     },
     "since": {
-      "TI-83": "0.01013|2-Samp𝙵Test "
+      "TI-83": "0.01013"
     }
   },
   "0xBB49": {
@@ -11386,7 +11386,7 @@
     }
   },
   "0xBB38": {
-    "name": "Shade𝐅(",
+    "name": "Shade𝙵(",
     "accessibleName": "ShadeF(",
     "nameVariants": [
       "Shade𝐅("
@@ -11398,10 +11398,10 @@
     ],
     "syntaxes": [
       {
-        "syntax": "Shade𝐅(lowerbound,upperbound,numerator df,denominator df[,color#])",
+        "syntax": "Shade𝙵(lowerbound,upperbound,numerator df,denominator df[,color#])",
         "arguments": [
           [
-            "𝐅",
+            "𝙵",
             "",
             false
           ],
@@ -11431,7 +11431,7 @@
             true
           ]
         ],
-        "description": "Draws the density function for the 𝐅` `distribution specified by `numerator df` and `denominator df` and shades and colors the area between `lowerbound` and `upperbound`.\nColor#: 10 - 24 or color name pasted from [vars] COLOR.",
+        "description": "Draws the density function for the 𝙵` `distribution specified by `numerator df` and `denominator df` and shades and colors the area between `lowerbound` and `upperbound`.\nColor#: 10 - 24 or color name pasted from [vars] COLOR.",
         "inEditorOnly": false,
         "location": [
           "【2nd】",
@@ -11443,10 +11443,10 @@
       }
     ],
     "localizations": {
-      "FR": "Ombre𝐅("
+      "FR": "Ombre𝙵("
     },
     "since": {
-      "TI-83": "0.01013|Shade𝙵("
+      "TI-83": "0.01013"
     }
   },
   "0xBB35": {
@@ -17071,7 +17071,8 @@
     }
   },
   "0x5E80": {
-    "name": "|u",
+    "name": "u",
+    "accessibleName": "|u",
     "type": "variable",
     "categories": [
       "Char > Letters",
@@ -17079,7 +17080,7 @@
     ],
     "syntaxes": [
       {
-        "syntax": "|u",
+        "syntax": "u",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -17088,7 +17089,7 @@
       }
     ],
     "localizations": {
-      "FR": "|u"
+      "FR": "u"
     },
     "since": {
       "TI-82": "1.0|U𝑛",
@@ -17099,7 +17100,8 @@
     }
   },
   "0x5E81": {
-    "name": "|v",
+    "name": "v",
+    "accessibleName": "|v",
     "type": "variable",
     "categories": [
       "Char > Letters",
@@ -17107,7 +17109,7 @@
     ],
     "syntaxes": [
       {
-        "syntax": "|v",
+        "syntax": "v",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -17116,7 +17118,7 @@
       }
     ],
     "localizations": {
-      "FR": "|v"
+      "FR": "v"
     },
     "since": {
       "TI-82": "1.0|V𝑛",
@@ -17127,7 +17129,8 @@
     }
   },
   "0x5E82": {
-    "name": "|w",
+    "name": "w",
+    "accessibleName": "|w",
     "type": "variable",
     "categories": [
       "Char > Letters",
@@ -17135,7 +17138,7 @@
     ],
     "syntaxes": [
       {
-        "syntax": "|w",
+        "syntax": "w",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -17144,7 +17147,7 @@
       }
     ],
     "localizations": {
-      "FR": "|w"
+      "FR": "w"
     },
     "since": {
       "TI-83": "0.01013"
@@ -17745,14 +17748,15 @@
     }
   },
   "0x6206": {
-    "name": "[Sx]",
+    "name": "Sx",
+    "accessibleName": "[Sx]",
     "type": "variable",
     "categories": [
       "Statistics > XY"
     ],
     "syntaxes": [
       {
-        "syntax": "[Sx]",
+        "syntax": "Sx",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -17760,7 +17764,7 @@
       }
     ],
     "localizations": {
-      "FR": "[Sx]"
+      "FR": "Sx"
     },
     "since": {
       "TI-82": "1.0"
@@ -17790,14 +17794,15 @@
     }
   },
   "0x6208": {
-    "name": "[minX]",
+    "name": "minX",
+    "accessibleName": "[minX]",
     "type": "variable",
     "categories": [
       "Statistics > XY"
     ],
     "syntaxes": [
       {
-        "syntax": "[minX]",
+        "syntax": "minX",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -17805,21 +17810,22 @@
       }
     ],
     "localizations": {
-      "FR": "[minX]"
+      "FR": "minX"
     },
     "since": {
       "TI-82": "1.0"
     }
   },
   "0x6209": {
-    "name": "[maxX]",
+    "name": "maxX",
+    "accessibleName": "[maxX]",
     "type": "variable",
     "categories": [
       "Statistics > XY"
     ],
     "syntaxes": [
       {
-        "syntax": "[maxX]",
+        "syntax": "maxX",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -17827,21 +17833,22 @@
       }
     ],
     "localizations": {
-      "FR": "[maxX]"
+      "FR": "maxX"
     },
     "since": {
       "TI-82": "1.0"
     }
   },
   "0x620A": {
-    "name": "[minY]",
+    "name": "minY",
+    "accessibleName": "[minY]",
     "type": "variable",
     "categories": [
       "Statistics > XY"
     ],
     "syntaxes": [
       {
-        "syntax": "[minY]",
+        "syntax": "minY",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -17849,21 +17856,22 @@
       }
     ],
     "localizations": {
-      "FR": "[minY]"
+      "FR": "minY"
     },
     "since": {
       "TI-82": "1.0"
     }
   },
   "0x620B": {
-    "name": "[maxY]",
+    "name": "maxY",
+    "accessibleName": "[maxY]",
     "type": "variable",
     "categories": [
       "Statistics > XY"
     ],
     "syntaxes": [
       {
-        "syntax": "[maxY]",
+        "syntax": "maxY",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -17871,7 +17879,7 @@
       }
     ],
     "localizations": {
-      "FR": "[maxY]"
+      "FR": "maxY"
     },
     "since": {
       "TI-82": "1.0"
@@ -17951,14 +17959,15 @@
     }
   },
   "0x620F": {
-    "name": "[Sy]",
+    "name": "Sy",
+    "accessibleName": "[Sy]",
     "type": "variable",
     "categories": [
       "Statistics > XY"
     ],
     "syntaxes": [
       {
-        "syntax": "[Sy]",
+        "syntax": "Sy",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -17966,7 +17975,7 @@
       }
     ],
     "localizations": {
-      "FR": "[Sy]"
+      "FR": "Sy"
     },
     "since": {
       "TI-82": "1.0"
@@ -18019,14 +18028,15 @@
     }
   },
   "0x6212": {
-    "name": "[r]",
+    "name": "r",
+    "accessibleName": "[r]",
     "type": "variable",
     "categories": [
       "Statistics > EQ"
     ],
     "syntaxes": [
       {
-        "syntax": "[r]",
+        "syntax": "r",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -18034,14 +18044,15 @@
       }
     ],
     "localizations": {
-      "FR": "[r]"
+      "FR": "r"
     },
     "since": {
       "TI-82": "1.0"
     }
   },
   "0x6213": {
-    "name": "[Med]",
+    "name": "Med",
+    "accessibleName": "[Med]",
     "type": "variable",
     "categories": [
       "Catalog > M",
@@ -18049,7 +18060,7 @@
     ],
     "syntaxes": [
       {
-        "syntax": "[Med]",
+        "syntax": "Med",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -18058,7 +18069,7 @@
       }
     ],
     "localizations": {
-      "FR": "[Med]"
+      "FR": "Med"
     },
     "since": {
       "TI-82": "1.0"
@@ -18117,14 +18128,15 @@
     }
   },
   "0x6216": {
-    "name": "[|a]",
+    "name": "a",
+    "accessibleName": "[|a]",
     "type": "variable",
     "categories": [
       "Statistics > EQ"
     ],
     "syntaxes": [
       {
-        "syntax": "[|a]",
+        "syntax": "a",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -18132,21 +18144,22 @@
       }
     ],
     "localizations": {
-      "FR": "[|a]"
+      "FR": "a"
     },
     "since": {
       "TI-82": "1.0"
     }
   },
   "0x6217": {
-    "name": "[|b]",
+    "name": "b",
+    "accessibleName": "[|b]",
     "type": "variable",
     "categories": [
       "Statistics > EQ"
     ],
     "syntaxes": [
       {
-        "syntax": "[|b]",
+        "syntax": "b",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -18154,21 +18167,22 @@
       }
     ],
     "localizations": {
-      "FR": "[|b]"
+      "FR": "b"
     },
     "since": {
       "TI-82": "1.0"
     }
   },
   "0x6218": {
-    "name": "[|c]",
+    "name": "c",
+    "accessibleName": "[|c]",
     "type": "variable",
     "categories": [
       "Statistics > EQ"
     ],
     "syntaxes": [
       {
-        "syntax": "[|c]",
+        "syntax": "c",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -18176,21 +18190,22 @@
       }
     ],
     "localizations": {
-      "FR": "[|c]"
+      "FR": "c"
     },
     "since": {
       "TI-82": "1.0"
     }
   },
   "0x6219": {
-    "name": "[|d]",
+    "name": "d",
+    "accessibleName": "[|d]",
     "type": "variable",
     "categories": [
       "Statistics > EQ"
     ],
     "syntaxes": [
       {
-        "syntax": "[|d]",
+        "syntax": "d",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -18198,21 +18213,22 @@
       }
     ],
     "localizations": {
-      "FR": "[|d]"
+      "FR": "d"
     },
     "since": {
       "TI-82": "1.0"
     }
   },
   "0x621A": {
-    "name": "[|e]",
+    "name": "e",
+    "accessibleName": "[|e]",
     "type": "variable",
     "categories": [
       "Statistics > EQ"
     ],
     "syntaxes": [
       {
-        "syntax": "[|e]",
+        "syntax": "e",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -18220,7 +18236,7 @@
       }
     ],
     "localizations": {
-      "FR": "[|e]"
+      "FR": "e"
     },
     "since": {
       "TI-82": "1.0"
@@ -18397,14 +18413,15 @@
     }
   },
   "0x6222": {
-    "name": "[p]",
+    "name": "p",
+    "accessibleName": "[p]",
     "type": "variable",
     "categories": [
       "Statistics > Test"
     ],
     "syntaxes": [
       {
-        "syntax": "[p]",
+        "syntax": "p",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -18412,21 +18429,22 @@
       }
     ],
     "localizations": {
-      "FR": "[p]"
+      "FR": "p"
     },
     "since": {
       "TI-83": "0.01013"
     }
   },
   "0x6223": {
-    "name": "[z]",
+    "name": "z",
+    "accessibleName": "[z]",
     "type": "variable",
     "categories": [
       "Statistics > Test"
     ],
     "syntaxes": [
       {
-        "syntax": "[z]",
+        "syntax": "z",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -18434,21 +18452,22 @@
       }
     ],
     "localizations": {
-      "FR": "[z]"
+      "FR": "z"
     },
     "since": {
       "TI-83": "0.01013"
     }
   },
   "0x6224": {
-    "name": "[t]",
+    "name": "t",
+    "accessibleName": "[t]",
     "type": "variable",
     "categories": [
       "Statistics > Test"
     ],
     "syntaxes": [
       {
-        "syntax": "[t]",
+        "syntax": "t",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -18456,7 +18475,7 @@
       }
     ],
     "localizations": {
-      "FR": "[t]"
+      "FR": "t"
     },
     "since": {
       "TI-83": "0.01013"
@@ -18490,14 +18509,15 @@
     }
   },
   "0x6226": {
-    "name": "[|F]",
+    "name": "𝙵",
+    "accessibleName": "[|F]",
     "type": "variable",
     "categories": [
       "Statistics > Test"
     ],
     "syntaxes": [
       {
-        "syntax": "[|F]",
+        "syntax": "𝙵",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -18505,21 +18525,22 @@
       }
     ],
     "localizations": {
-      "FR": "[|F]"
+      "FR": "𝙵"
     },
     "since": {
       "TI-83": "0.01013"
     }
   },
   "0x6227": {
-    "name": "[df]",
+    "name": "df",
+    "accessibleName": "[df]",
     "type": "variable",
     "categories": [
       "Statistics > Test"
     ],
     "syntaxes": [
       {
-        "syntax": "[df]",
+        "syntax": "df",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -18527,7 +18548,7 @@
       }
     ],
     "localizations": {
-      "FR": "[df]"
+      "FR": "df"
     },
     "since": {
       "TI-83": "0.01013"
@@ -18839,14 +18860,15 @@
     }
   },
   "0x6234": {
-    "name": "[s]",
+    "name": "s",
+    "accessibleName": "[s]",
     "type": "variable",
     "categories": [
       "Statistics > Test"
     ],
     "syntaxes": [
       {
-        "syntax": "[s]",
+        "syntax": "s",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -18854,7 +18876,7 @@
       }
     ],
     "localizations": {
-      "FR": "[s]"
+      "FR": "s"
     },
     "since": {
       "TI-83": "0.01013"
@@ -18907,14 +18929,15 @@
     }
   },
   "0x6237": {
-    "name": "[factordf]",
+    "name": "df",
+    "accessibleName": "[factordf]",
     "type": "text/symbol only",
     "categories": [
       "Other (non-catalog) > Other"
     ],
     "syntaxes": [
       {
-        "syntax": "[factordf]",
+        "syntax": "df",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -18922,21 +18945,22 @@
       }
     ],
     "localizations": {
-      "FR": "[factordf]"
+      "FR": "df"
     },
     "since": {
       "TI-83": "0.01013"
     }
   },
   "0x6238": {
-    "name": "[factorSS]",
+    "name": "SS",
+    "accessibleName": "[factorSS]",
     "type": "text/symbol only",
     "categories": [
       "Other (non-catalog) > Other"
     ],
     "syntaxes": [
       {
-        "syntax": "[factorSS]",
+        "syntax": "SS",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -18944,21 +18968,22 @@
       }
     ],
     "localizations": {
-      "FR": "[factorSS]"
+      "FR": "SS"
     },
     "since": {
       "TI-83": "0.01013"
     }
   },
   "0x6239": {
-    "name": "[factorMS]",
+    "name": "MS",
+    "accessibleName": "[factorMS]",
     "type": "text/symbol only",
     "categories": [
       "Other (non-catalog) > Other"
     ],
     "syntaxes": [
       {
-        "syntax": "[factorMS]",
+        "syntax": "MS",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -18966,21 +18991,22 @@
       }
     ],
     "localizations": {
-      "FR": "[factorMS]"
+      "FR": "MS"
     },
     "since": {
       "TI-83": "0.01013"
     }
   },
   "0x623A": {
-    "name": "[errordf]",
+    "name": "df",
+    "accessibleName": "[errordf]",
     "type": "text/symbol only",
     "categories": [
       "Other (non-catalog) > Other"
     ],
     "syntaxes": [
       {
-        "syntax": "[errordf]",
+        "syntax": "df",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -18988,21 +19014,22 @@
       }
     ],
     "localizations": {
-      "FR": "[errordf]"
+      "FR": "df"
     },
     "since": {
       "TI-83": "0.01013"
     }
   },
   "0x623B": {
-    "name": "[errorSS]",
+    "name": "SS",
+    "accessibleName": "[errorSS]",
     "type": "text/symbol only",
     "categories": [
       "Finance > Vars"
     ],
     "syntaxes": [
       {
-        "syntax": "[errorSS]",
+        "syntax": "SS",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -19010,21 +19037,22 @@
       }
     ],
     "localizations": {
-      "FR": "[errorSS]"
+      "FR": "SS"
     },
     "since": {
       "TI-83": "0.01013"
     }
   },
   "0x623C": {
-    "name": "[errorMS]",
+    "name": "MS",
+    "accessibleName": "[errorMS]",
     "type": "text/symbol only",
     "categories": [
       "Other (non-catalog) > Other"
     ],
     "syntaxes": [
       {
-        "syntax": "[errorMS]",
+        "syntax": "MS",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -19032,7 +19060,7 @@
       }
     ],
     "localizations": {
-      "FR": "[errorMS]"
+      "FR": "MS"
     },
     "since": {
       "TI-83": "0.01013"
@@ -19457,7 +19485,7 @@
     }
   },
   "0x6310": {
-    "name": "θMin",
+    "name": "θmin",
     "accessibleName": "thetaMin",
     "nameVariants": [
       "θMin"
@@ -19468,7 +19496,7 @@
     ],
     "syntaxes": [
       {
-        "syntax": "θMin",
+        "syntax": "θmin",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -19477,14 +19505,14 @@
       }
     ],
     "localizations": {
-      "FR": "θMin"
+      "FR": "θmin"
     },
     "since": {
-      "TI-82": "1.0|θmin"
+      "TI-82": "1.0"
     }
   },
   "0x6311": {
-    "name": "θMax",
+    "name": "θmax",
     "accessibleName": "thetaMax",
     "nameVariants": [
       "θMax"
@@ -19495,7 +19523,7 @@
     ],
     "syntaxes": [
       {
-        "syntax": "θMax",
+        "syntax": "θmax",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -19504,10 +19532,10 @@
       }
     ],
     "localizations": {
-      "FR": "θMax"
+      "FR": "θmax"
     },
     "since": {
-      "TI-82": "1.0|θmax"
+      "TI-82": "1.0"
     }
   },
   "0x6312": {
@@ -19899,7 +19927,7 @@
     }
   },
   "0x6321": {
-    "name": "∆Tbl",
+    "name": "ΔTbl",
     "accessibleName": "DeltaTbl",
     "nameVariants": [
       "∆Tbl"
@@ -19910,7 +19938,7 @@
     ],
     "syntaxes": [
       {
-        "syntax": "∆Tbl",
+        "syntax": "ΔTbl",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -19919,10 +19947,10 @@
       }
     ],
     "localizations": {
-      "FR": "∆Tbl"
+      "FR": "ΔTbl"
     },
     "since": {
-      "TI-82": "1.0|ΔTbl"
+      "TI-82": "1.0"
     }
   },
   "0x6322": {
@@ -20019,7 +20047,7 @@
     }
   },
   "0x6326": {
-    "name": "∆X",
+    "name": "ΔX",
     "accessibleName": "DeltaX",
     "nameVariants": [
       "∆X"
@@ -20030,7 +20058,7 @@
     ],
     "syntaxes": [
       {
-        "syntax": "∆X",
+        "syntax": "ΔX",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -20039,14 +20067,14 @@
       }
     ],
     "localizations": {
-      "FR": "∆X"
+      "FR": "ΔX"
     },
     "since": {
-      "TI-82": "1.0|ΔX"
+      "TI-82": "1.0"
     }
   },
   "0x6327": {
-    "name": "∆Y",
+    "name": "ΔY",
     "accessibleName": "DeltaY",
     "nameVariants": [
       "∆Y"
@@ -20057,7 +20085,7 @@
     ],
     "syntaxes": [
       {
-        "syntax": "∆Y",
+        "syntax": "ΔY",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -20066,10 +20094,10 @@
       }
     ],
     "localizations": {
-      "FR": "∆Y"
+      "FR": "ΔY"
     },
     "since": {
-      "TI-82": "1.0|ΔY"
+      "TI-82": "1.0"
     }
   },
   "0x6328": {
@@ -20255,14 +20283,15 @@
     }
   },
   "0x6330": {
-    "name": "|P/Y",
+    "name": "P/Y",
+    "accessibleName": "|P/Y",
     "type": "variable",
     "categories": [
       "Finance > Vars"
     ],
     "syntaxes": [
       {
-        "syntax": "|P/Y",
+        "syntax": "P/Y",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -20270,21 +20299,22 @@
       }
     ],
     "localizations": {
-      "FR": "|P/Y"
+      "FR": "P/Y"
     },
     "since": {
       "TI-83": "0.01013"
     }
   },
   "0x6331": {
-    "name": "|C/Y",
+    "name": "C/Y",
+    "accessibleName": "|C/Y",
     "type": "variable",
     "categories": [
       "Finance > Vars"
     ],
     "syntaxes": [
       {
-        "syntax": "|C/Y",
+        "syntax": "C/Y",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -20292,7 +20322,7 @@
       }
     ],
     "localizations": {
-      "FR": "|C/Y"
+      "FR": "C/Y"
     },
     "since": {
       "TI-83": "0.01013"
@@ -22586,7 +22616,7 @@
     }
   },
   "0xBBA7": {
-    "name": "|π",
+    "name": "π",
     "accessibleName": "greek_pi",
     "nameVariants": [
       "|π"
@@ -22597,7 +22627,7 @@
     ],
     "syntaxes": [
       {
-        "syntax": "|π",
+        "syntax": "π",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -22605,10 +22635,10 @@
       }
     ],
     "localizations": {
-      "FR": "|π"
+      "FR": "π"
     },
     "since": {
-      "TI-83+": "1.03|π"
+      "TI-83+": "1.03"
     }
   },
   "0xBBA8": {
@@ -22708,7 +22738,7 @@
     }
   },
   "0xBBAD": {
-    "name": "ṗ",
+    "name": "p̂",
     "accessibleName": "phat",
     "nameVariants": [
       "ṗ"
@@ -22719,7 +22749,7 @@
     ],
     "syntaxes": [
       {
-        "syntax": "ṗ",
+        "syntax": "p̂",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -22727,10 +22757,10 @@
       }
     ],
     "localizations": {
-      "FR": "ṗ"
+      "FR": "p̂"
     },
     "since": {
-      "TI-83+": "1.03|p̂"
+      "TI-83+": "1.03"
     }
   },
   "0xBBAE": {
@@ -22758,7 +22788,7 @@
     }
   },
   "0xBBAF": {
-    "name": "𝐅",
+    "name": "𝙵",
     "accessibleName": "|F",
     "nameVariants": [
       "𝐅",
@@ -22770,7 +22800,7 @@
     ],
     "syntaxes": [
       {
-        "syntax": "𝐅",
+        "syntax": "𝙵",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -22778,10 +22808,10 @@
       }
     ],
     "localizations": {
-      "FR": "𝐅"
+      "FR": "𝙵"
     },
     "since": {
-      "TI-83+": "1.03|𝙵"
+      "TI-83+": "1.03"
     }
   },
   "0xBBB0": {
@@ -23572,15 +23602,14 @@
     }
   },
   "0xBBD5": {
-    "name": "‛",
-    "accessibleName": "`",
+    "name": "`",
     "type": "text/symbol only",
     "categories": [
       "Char > Other"
     ],
     "syntaxes": [
       {
-        "syntax": "‛",
+        "syntax": "`",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -23588,10 +23617,10 @@
       }
     ],
     "localizations": {
-      "FR": "‛"
+      "FR": "`"
     },
     "since": {
-      "TI-83+": "1.15|`"
+      "TI-83+": "1.15"
     }
   },
   "0xBBD6": {
@@ -24243,7 +24272,7 @@
     }
   },
   "0xBBF2": {
-    "name": "🡅",
+    "name": "🡁",
     "accessibleName": "bolduparrow",
     "nameVariants": [
       "🡅"
@@ -24254,7 +24283,7 @@
     ],
     "syntaxes": [
       {
-        "syntax": "🡅",
+        "syntax": "🡁",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -24262,14 +24291,14 @@
       }
     ],
     "localizations": {
-      "FR": "🡅"
+      "FR": "🡁"
     },
     "since": {
-      "TI-83+": "1.16|🡁"
+      "TI-83+": "1.16"
     }
   },
   "0xBBF3": {
-    "name": "🡇",
+    "name": "🠿",
     "accessibleName": "bolddownarrow",
     "nameVariants": [
       "🡇"
@@ -24280,7 +24309,7 @@
     ],
     "syntaxes": [
       {
-        "syntax": "🡇",
+        "syntax": "🠿",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -24288,10 +24317,10 @@
       }
     ],
     "localizations": {
-      "FR": "🡇"
+      "FR": "🠿"
     },
     "since": {
-      "TI-83+": "1.16|🠿"
+      "TI-83+": "1.16"
     }
   },
   "0xBBF4": {
@@ -24527,7 +24556,7 @@
     }
   },
   "0xEF2F": {
-    "name": "ᵤ",
+    "name": "␣",
     "accessibleName": "Un/d",
     "nameVariants": [
       "ᵤ"
@@ -24538,7 +24567,7 @@
     ],
     "syntaxes": [
       {
-        "syntax": "ᵤ",
+        "syntax": "␣",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -24546,10 +24575,10 @@
       }
     ],
     "localizations": {
-      "FR": "ᵤ"
+      "FR": "␣"
     },
     "since": {
-      "TI-84+": "2.53|␣"
+      "TI-84+": "2.53"
     }
   },
   "0xEF36": {
@@ -25291,7 +25320,7 @@
     }
   },
   "0xEF73": {
-    "name": "·",
+    "name": ".",
     "accessibleName": "tinydotplot",
     "nameVariants": [
       "plottinydot"
@@ -25302,7 +25331,7 @@
     ],
     "syntaxes": [
       {
-        "syntax": "·",
+        "syntax": ".",
         "comment": "",
         "arguments": [],
         "description": "",
@@ -25310,10 +25339,10 @@
       }
     ],
     "localizations": {
-      "FR": "·"
+      "FR": "."
     },
     "since": {
-      "TI-84+CSE": "4.0|."
+      "TI-84+CSE": "4.0"
     }
   },
   "0xEF7A": {

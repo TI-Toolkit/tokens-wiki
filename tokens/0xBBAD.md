@@ -2,9 +2,9 @@
 |---------------|-------|
 | Hex Value     | `$BBAD`|
 | Categories    | <ul><li>[Char](<../categories/Char.md>) > [Other](<../categories/Char.md#Other>)</li></ul> |
-| Localizations | <ul><li><b>FR</b>: `ṗ`</li></ul> |
+| Localizations | <ul><li><b>FR</b>: `p̂`</li></ul> |
 
-# `ṗ`
+# `p̂`
 
 ## Overview
 
@@ -12,7 +12,7 @@
 
 
 ## Syntax
-`ṗ`
+`p̂`
 
 <hr>
 

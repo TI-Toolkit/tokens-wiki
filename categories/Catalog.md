@@ -42,7 +42,7 @@
  * <a href="../tokens/0xCB.md" title="0xCB">cosh⁻¹(</a>
  * <a href="../tokens/0x2E.md" title="0x2E">CubicReg </a>
  * <a href="../tokens/0xBB29.md" title="0xBB29">cumSum(</a>
- * <a href="../tokens/0xBB14.md" title="0xBB14">𝐅cdf(</a>
+ * <a href="../tokens/0xBB14.md" title="0xBB14">𝙵cdf(</a>
  * <a href="../tokens/0xBB13.md" title="0xBB13">χ²cdf(</a>
 
 ## <a name="D"></a>D
@@ -81,7 +81,7 @@
 ## <a name="F"></a>F
 
  * <a href="../tokens/0x03.md" title="0x03">►Frac</a>
- * <a href="../tokens/0xBB14.md" title="0xBB14">𝐅cdf(</a>
+ * <a href="../tokens/0xBB14.md" title="0xBB14">𝙵cdf(</a>
  * <a href="../tokens/0xE2.md" title="0xE2">Fill(</a>
  * <a href="../tokens/0x73.md" title="0x73">Fix </a>
  * <a href="../tokens/0x69.md" title="0x69">Float</a>
@@ -92,7 +92,7 @@
  * <a href="../tokens/0x96.md" title="0x96">FnOn </a>
  * <a href="../tokens/0xD3.md" title="0xD3">For(</a>
  * <a href="../tokens/0xBA.md" title="0xBA">fPart(</a>
- * <a href="../tokens/0xBB1E.md" title="0xBB1E">𝐅pdf(</a>
+ * <a href="../tokens/0xBB1E.md" title="0xBB1E">𝙵pdf(</a>
  * <a href="../tokens/0x75.md" title="0x75">Full</a>
  * <a href="../tokens/0x76.md" title="0x76">Func</a>
 
@@ -163,10 +163,10 @@
 
 ## <a name="M"></a>M
 
- * <a href="../tokens/0x6213.md" title="0x6213">[Med]</a>
  * <a href="../tokens/0xBB39.md" title="0xBB39">Matr►list(</a>
  * <a href="../tokens/0x19.md" title="0x19">max(</a>
  * <a href="../tokens/0x21.md" title="0x21">mean(</a>
+ * <a href="../tokens/0x6213.md" title="0x6213">Med</a>
  * <a href="../tokens/0xF8.md" title="0xF8">Med-Med </a>
  * <a href="../tokens/0x1F.md" title="0x1F">median(</a>
  * <a href="../tokens/0xE6.md" title="0xE6">Menu(</a>
@@ -244,7 +244,7 @@
  * <a href="../tokens/0xBB3E.md" title="0xBB3E">1-PropZTest(</a>
  * <a href="../tokens/0xBB44.md" title="0xBB44">2-PropZInt(</a>
  * <a href="../tokens/0xBB3F.md" title="0xBB3F">2-PropZTest(</a>
- * <a href="../tokens/0xBB1E.md" title="0xBB1E">𝐅pdf(</a>
+ * <a href="../tokens/0xBB1E.md" title="0xBB1E">𝙵pdf(</a>
  * <a href="../tokens/0x1D.md" title="0x1D">P►Rx(</a>
  * <a href="../tokens/0x1E.md" title="0x1E">P►Ry(</a>
  * <a href="../tokens/0x77.md" title="0x77">Param</a>
@@ -311,7 +311,7 @@
 
 ## <a name="S"></a>S
 
- * <a href="../tokens/0xBB47.md" title="0xBB47">2-Samp𝐅Test </a>
+ * <a href="../tokens/0xBB47.md" title="0xBB47">2-Samp𝙵Test </a>
  * <a href="../tokens/0xBB49.md" title="0xBB49">2-SampTInt </a>
  * <a href="../tokens/0xBB46.md" title="0xBB46">2-SampTTest </a>
  * <a href="../tokens/0xBB42.md" title="0xBB42">2-SampZInt(</a>
@@ -326,7 +326,7 @@
  * <a href="../tokens/0xBB4A.md" title="0xBB4A">SetUpEditor </a>
  * <a href="../tokens/0xBB36.md" title="0xBB36">Shade_t(</a>
  * <a href="../tokens/0xA4.md" title="0xA4">Shade(</a>
- * <a href="../tokens/0xBB38.md" title="0xBB38">Shade𝐅(</a>
+ * <a href="../tokens/0xBB38.md" title="0xBB38">Shade𝙵(</a>
  * <a href="../tokens/0xBB35.md" title="0xBB35">ShadeNorm(</a>
  * <a href="../tokens/0xBB37.md" title="0xBB37">Shadeχ²(</a>
  * <a href="../tokens/0x7E01.md" title="0x7E01">Simul</a>

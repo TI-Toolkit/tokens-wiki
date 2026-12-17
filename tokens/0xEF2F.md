@@ -2,9 +2,9 @@
 |---------------|-------|
 | Hex Value     | `$EF2F`|
 | Categories    | <ul><li>[Char](<../categories/Char.md>) > [Other](<../categories/Char.md#Other>)</li></ul> |
-| Localizations | <ul><li><b>FR</b>: `ᵤ`</li></ul> |
+| Localizations | <ul><li><b>FR</b>: `␣`</li></ul> |
 
-# `ᵤ`
+# `␣`
 
 ## Overview
 
@@ -12,7 +12,7 @@
 
 
 ## Syntax
-`ᵤ`
+`␣`
 
 <hr>
 

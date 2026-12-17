@@ -1,6 +1,7 @@
 "use strict"
 import * as fs from 'fs';
 import sanitize from 'sanitize-filename';
+import { parse as CSVParse } from 'csv-parse/sync';
 
 const capitalizeFirstLetter = function(str) {
     return str.charAt(0).toUpperCase() + str.slice(1);
@@ -30,6 +31,20 @@ function historyName(name) {
 }
 
 const tokens = JSON.parse(fs.readFileSync('./output/TI-84_Plus_CE_catalog-tokens.json', 'utf8'));
+
+// Keep existing page aliases and TI|BD lookups independent of display names.
+const fileNames = {};
+if (fs.existsSync('./input/adriweb_tokens.csv')) {
+    const fileContents = fs.readFileSync('./input/adriweb_tokens.csv', 'utf8');
+    for (const tok of CSVParse(fileContents, { columns: true, skip_empty_lines: true })) {
+        const bytes = `0x${tok['Byte 1'].padStart(2, '0')}${tok['Byte 2'] ? tok['Byte 2'].padStart(2, '0') : ''}`;
+        const enName = tok['Readable Name'];
+        // Some bytes have more than one spelling in the CSV (e.g. GridDot and GridOn).
+        if (!(bytes in fileNames) || enName === tokens[bytes]?.name) {
+            fileNames[bytes] = enName;
+        }
+    }
+}
 
 emptyDir('./output/wikipages/categories');
 emptyDir('./output/wikipages/tokens');
@@ -146,17 +161,17 @@ ${info.specialCategory}
     }
 
     // for the output file name...
-    let cleanName = cleanTokNameForFile(token.name, bytes, (token?._mainCatForFilename ?? bytes), token.isAlias);
-    if (token.name !== cleanName && `${cleanName} ` !== token.name) {
-        // console.log(`[Warning] name difference for bytes ${bytes} : [${token.name ?? '???'}] vs [${cleanName}]`);
-    }
-    if (filenamesUsedSoFar[cleanName.toLocaleLowerCase()]) {
+    const fileName = (fileNames[bytes] ?? token.name).replaceAll('\n', '⏎ (newline)');
+    let cleanName = cleanTokNameForFile(fileName, bytes, (token?._mainCatForFilename ?? bytes), token.isAlias);
+    // Filesystems can also equate distinct lowercase names, such as SS and ß.
+    if (filenamesUsedSoFar[cleanName.toLocaleLowerCase()] || fs.existsSync(`output/wikipages/tokens/${cleanName}.md`)) {
         cleanName += `_(${bytes.substring(2)})`;
     }
 
     let cleanAccessibleName = null;
-    if (token.accessibleName) {
-        cleanAccessibleName = cleanTokNameForFile(token.accessibleName, bytes, (token?._mainCatForFilename ?? bytes), token.isAlias);
+    const accessibleName = token.accessibleName ?? token.name;
+    if (accessibleName !== fileName) {
+        cleanAccessibleName = cleanTokNameForFile(accessibleName, bytes, (token?._mainCatForFilename ?? bytes), token.isAlias);
         if (filenamesUsedSoFar[cleanAccessibleName.toLocaleLowerCase()]) {
             cleanAccessibleName += `_(${bytes.substring(2)})`;
         }

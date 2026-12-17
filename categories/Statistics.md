@@ -7,7 +7,7 @@
  * <a href="../tokens/0xBB11.md" title="0xBB11">invNorm(</a>
  * <a href="../tokens/0xBB12.md" title="0xBB12">tcdf(</a>
  * <a href="../tokens/0xBB13.md" title="0xBB13">χ²cdf(</a>
- * <a href="../tokens/0xBB14.md" title="0xBB14">𝐅cdf(</a>
+ * <a href="../tokens/0xBB14.md" title="0xBB14">𝙵cdf(</a>
  * <a href="../tokens/0xBB15.md" title="0xBB15">binompdf(</a>
  * <a href="../tokens/0xBB16.md" title="0xBB16">binomcdf(</a>
  * <a href="../tokens/0xBB17.md" title="0xBB17">poissonpdf(</a>
@@ -17,21 +17,21 @@
  * <a href="../tokens/0xBB1B.md" title="0xBB1B">normalpdf(</a>
  * <a href="../tokens/0xBB1C.md" title="0xBB1C">tpdf(</a>
  * <a href="../tokens/0xBB1D.md" title="0xBB1D">χ²pdf(</a>
- * <a href="../tokens/0xBB1E.md" title="0xBB1E">𝐅pdf(</a>
+ * <a href="../tokens/0xBB1E.md" title="0xBB1E">𝙵pdf(</a>
  * <a href="../tokens/0xBB35.md" title="0xBB35">ShadeNorm(</a>
  * <a href="../tokens/0xBB36.md" title="0xBB36">Shade_t(</a>
  * <a href="../tokens/0xBB37.md" title="0xBB37">Shadeχ²(</a>
- * <a href="../tokens/0xBB38.md" title="0xBB38">Shade𝐅(</a>
+ * <a href="../tokens/0xBB38.md" title="0xBB38">Shade𝙵(</a>
 
 ## <a name="EQ"></a>EQ
 
  * <a href="../tokens/0x6201.md" title="0x6201">RegEQ</a>
- * <a href="../tokens/0x6212.md" title="0x6212">[r]</a>
- * <a href="../tokens/0x6216.md" title="0x6216">[|a]</a>
- * <a href="../tokens/0x6217.md" title="0x6217">[|b]</a>
- * <a href="../tokens/0x6218.md" title="0x6218">[|c]</a>
- * <a href="../tokens/0x6219.md" title="0x6219">[|d]</a>
- * <a href="../tokens/0x621A.md" title="0x621A">[|e]</a>
+ * <a href="../tokens/0x6212.md" title="0x6212">r</a>
+ * <a href="../tokens/0x6216.md" title="0x6216">a</a>
+ * <a href="../tokens/0x6217.md" title="0x6217">b</a>
+ * <a href="../tokens/0x6218.md" title="0x6218">c</a>
+ * <a href="../tokens/0x6219.md" title="0x6219">d</a>
+ * <a href="../tokens/0x621A.md" title="0x621A">e</a>
  * <a href="../tokens/0x6235.md" title="0x6235">r²</a>
  * <a href="../tokens/0x6236.md" title="0x6236">R²</a>
 
@@ -53,7 +53,7 @@
  * <a href="../tokens/0xBB43.md" title="0xBB43">1-PropZInt(</a>
  * <a href="../tokens/0xBB44.md" title="0xBB44">2-PropZInt(</a>
  * <a href="../tokens/0xBB46.md" title="0xBB46">2-SampTTest </a>
- * <a href="../tokens/0xBB47.md" title="0xBB47">2-Samp𝐅Test </a>
+ * <a href="../tokens/0xBB47.md" title="0xBB47">2-Samp𝙵Test </a>
  * <a href="../tokens/0xBB48.md" title="0xBB48">TInterval </a>
  * <a href="../tokens/0xBB49.md" title="0xBB49">2-SampTInt </a>
  * <a href="../tokens/0xBB4A.md" title="0xBB4A">SetUpEditor </a>
@@ -71,7 +71,7 @@
 
 ## <a name="Points"></a>Points
 
- * <a href="../tokens/0x6213.md" title="0x6213">[Med]</a>
+ * <a href="../tokens/0x6213.md" title="0x6213">Med</a>
  * <a href="../tokens/0x6214.md" title="0x6214">Q₁</a>
  * <a href="../tokens/0x6215.md" title="0x6215">Q₃</a>
  * <a href="../tokens/0x621B.md" title="0x621B">x₁</a>
@@ -83,12 +83,12 @@
 
 ## <a name="Test"></a>Test
 
- * <a href="../tokens/0x6222.md" title="0x6222">[p]</a>
- * <a href="../tokens/0x6223.md" title="0x6223">[z]</a>
- * <a href="../tokens/0x6224.md" title="0x6224">[t]</a>
+ * <a href="../tokens/0x6222.md" title="0x6222">p</a>
+ * <a href="../tokens/0x6223.md" title="0x6223">z</a>
+ * <a href="../tokens/0x6224.md" title="0x6224">t</a>
  * <a href="../tokens/0x6225.md" title="0x6225">χ²</a>
- * <a href="../tokens/0x6226.md" title="0x6226">[|F]</a>
- * <a href="../tokens/0x6227.md" title="0x6227">[df]</a>
+ * <a href="../tokens/0x6226.md" title="0x6226">𝙵</a>
+ * <a href="../tokens/0x6227.md" title="0x6227">df</a>
  * <a href="../tokens/0x6228.md" title="0x6228">p̂</a>
  * <a href="../tokens/0x6229.md" title="0x6229">p̂₁</a>
  * <a href="../tokens/0x622A.md" title="0x622A">p̂₂</a>
@@ -101,20 +101,20 @@
  * <a href="../tokens/0x6231.md" title="0x6231">Sxp</a>
  * <a href="../tokens/0x6232.md" title="0x6232">lower</a>
  * <a href="../tokens/0x6233.md" title="0x6233">upper</a>
- * <a href="../tokens/0x6234.md" title="0x6234">[s]</a>
+ * <a href="../tokens/0x6234.md" title="0x6234">s</a>
 
 ## <a name="XY"></a>XY
 
  * <a href="../tokens/0x6202.md" title="0x6202">n</a>
  * <a href="../tokens/0x6203.md" title="0x6203">x̄</a>
- * <a href="../tokens/0x6206.md" title="0x6206">[Sx]</a>
+ * <a href="../tokens/0x6206.md" title="0x6206">Sx</a>
  * <a href="../tokens/0x6207.md" title="0x6207">σx</a>
- * <a href="../tokens/0x6208.md" title="0x6208">[minX]</a>
- * <a href="../tokens/0x6209.md" title="0x6209">[maxX]</a>
- * <a href="../tokens/0x620A.md" title="0x620A">[minY]</a>
- * <a href="../tokens/0x620B.md" title="0x620B">[maxY]</a>
+ * <a href="../tokens/0x6208.md" title="0x6208">minX</a>
+ * <a href="../tokens/0x6209.md" title="0x6209">maxX</a>
+ * <a href="../tokens/0x620A.md" title="0x620A">minY</a>
+ * <a href="../tokens/0x620B.md" title="0x620B">maxY</a>
  * <a href="../tokens/0x620C.md" title="0x620C">ȳ</a>
- * <a href="../tokens/0x620F.md" title="0x620F">[Sy]</a>
+ * <a href="../tokens/0x620F.md" title="0x620F">Sy</a>
  * <a href="../tokens/0x6210.md" title="0x6210">σy</a>
 
 ## <a name="Σ"></a>Σ

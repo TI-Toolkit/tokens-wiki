@@ -122,9 +122,9 @@
  * <a href="../tokens/0x58.md" title="0x58">X</a>
  * <a href="../tokens/0x59.md" title="0x59">Y</a>
  * <a href="../tokens/0x5A.md" title="0x5A">Z</a>
- * <a href="../tokens/0x5E80.md" title="0x5E80">|u</a>
- * <a href="../tokens/0x5E81.md" title="0x5E81">|v</a>
- * <a href="../tokens/0x5E82.md" title="0x5E82">|w</a>
+ * <a href="../tokens/0x5E80.md" title="0x5E80">u</a>
+ * <a href="../tokens/0x5E81.md" title="0x5E81">v</a>
+ * <a href="../tokens/0x5E82.md" title="0x5E82">w</a>
  * <a href="../tokens/0xBBB0.md" title="0xBBB0">a</a>
  * <a href="../tokens/0xBBB1.md" title="0xBBB1">b</a>
  * <a href="../tokens/0xBBB2.md" title="0xBBB2">c</a>
@@ -162,12 +162,12 @@
  * <a href="../tokens/0x3B.md" title="0x3B">ᴇ</a>
  * <a href="../tokens/0x3F.md" title="0x3F">⏎ (newline)</a>
  * <a href="../tokens/0x632B.md" title="0x632B">𝗡</a>
- * <a href="../tokens/0xBBAD.md" title="0xBBAD">ṗ</a>
- * <a href="../tokens/0xBBAF.md" title="0xBBAF">𝐅</a>
+ * <a href="../tokens/0xBBAD.md" title="0xBBAD">p̂</a>
+ * <a href="../tokens/0xBBAF.md" title="0xBBAF">𝙵</a>
  * <a href="../tokens/0xBBCD.md" title="0xBBCD">Í</a>
  * <a href="../tokens/0xBBCF.md" title="0xBBCF">~</a>
  * <a href="../tokens/0xBBD0.md" title="0xBBD0">'</a>
- * <a href="../tokens/0xBBD5.md" title="0xBBD5">‛</a>
+ * <a href="../tokens/0xBBD5.md" title="0xBBD5">`</a>
  * <a href="../tokens/0xBBD8.md" title="0xBBD8">|</a>
  * <a href="../tokens/0xBBD9.md" title="0xBBD9">_</a>
  * <a href="../tokens/0xBBDB.md" title="0xBBDB">…</a>
@@ -181,12 +181,12 @@
  * <a href="../tokens/0xBBEE.md" title="0xBBEE">↓</a>
  * <a href="../tokens/0xBBF0.md" title="0xBBF0">×</a>
  * <a href="../tokens/0xBBF1.md" title="0xBBF1">∫</a>
- * <a href="../tokens/0xBBF2.md" title="0xBBF2">🡅</a>
- * <a href="../tokens/0xBBF3.md" title="0xBBF3">🡇</a>
+ * <a href="../tokens/0xBBF2.md" title="0xBBF2">🡁</a>
+ * <a href="../tokens/0xBBF3.md" title="0xBBF3">🠿</a>
  * <a href="../tokens/0xBBF4.md" title="0xBBF4">√</a>
  * <a href="../tokens/0xBBF5.md" title="0xBBF5">⌸</a>
  * <a href="../tokens/0xEF1E.md" title="0xEF1E">⬚</a>
  * <a href="../tokens/0xEF2E.md" title="0xEF2E">⁄</a>
- * <a href="../tokens/0xEF2F.md" title="0xEF2F">ᵤ</a>
- * <a href="../tokens/0xEF73.md" title="0xEF73">·</a>
+ * <a href="../tokens/0xEF2F.md" title="0xEF2F">␣</a>
+ * <a href="../tokens/0xEF73.md" title="0xEF73">.</a>
 

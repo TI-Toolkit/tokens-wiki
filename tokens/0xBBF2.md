@@ -2,9 +2,9 @@
 |---------------|-------|
 | Hex Value     | `$BBF2`|
 | Categories    | <ul><li>[Char](<../categories/Char.md>) > [Other](<../categories/Char.md#Other>)</li></ul> |
-| Localizations | <ul><li><b>FR</b>: `🡅`</li></ul> |
+| Localizations | <ul><li><b>FR</b>: `🡁`</li></ul> |
 
-# `🡅`
+# `🡁`
 
 ## Overview
 
@@ -12,7 +12,7 @@
 
 
 ## Syntax
-`🡅`
+`🡁`
 
 <hr>
 

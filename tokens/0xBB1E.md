@@ -2,24 +2,24 @@
 |---------------|-------|
 | Hex Value     | `$BB1E`|
 | Categories    | <ul><li>[Catalog](<../categories/Catalog.md>) > [F](<../categories/Catalog.md#F>)</li><li>[Catalog](<../categories/Catalog.md>) > [P](<../categories/Catalog.md#P>)</li><li>[Statistics](<../categories/Statistics.md>) > [Distributions](<../categories/Statistics.md#Distributions>)</li></ul> |
-| Localizations | <ul><li><b>FR</b>: `𝐅fdp(`</li></ul> |
+| Localizations | <ul><li><b>FR</b>: `𝙵fdp(`</li></ul> |
 
-# `𝐅pdf(`
+# `𝙵pdf(`
 
 ## Overview
-Computes the 𝐅 distribution probability between `lowerbound `and `upperbound` for the specified `numerator df` (degrees of freedom) and `denominator df`.
+Computes the 𝙵 distribution probability between `lowerbound `and `upperbound` for the specified `numerator df` (degrees of freedom) and `denominator df`.
 
 
 <b>Availability</b>: Token available everywhere.
 
 ## Syntax
-`𝐅pdf(x,numerator df,denominator df)`
+`𝙵pdf(x,numerator df,denominator df)`
 
 ## Arguments
 <table>
 <tr><th>Name</th><th>Type</th><th>Optional</th></tr>
 
-<tr><td><b>𝐅</b></td><td></td><td></td></tr>
+<tr><td><b>𝙵</b></td><td></td><td></td></tr>
 
 <tr><td><b>x</b></td><td></td><td></td></tr>
 

@@ -2,9 +2,9 @@
 |---------------|-------|
 | Hex Value     | `$BBA7`|
 | Categories    | <ul><li>[Other (non-catalog)](<../categories/Other (non-catalog).md>) > [Other](<../categories/Other (non-catalog).md#Other>)</li></ul> |
-| Localizations | <ul><li><b>FR</b>: `|π`</li></ul> |
+| Localizations | <ul><li><b>FR</b>: `π`</li></ul> |
 
-# `|π`
+# `π`
 
 ## Overview
 
@@ -12,7 +12,7 @@
 
 
 ## Syntax
-`|π`
+`π`
 
 <hr>
 
