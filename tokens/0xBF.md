@@ -86,7 +86,7 @@ This is then used to define exponentiation in general (for all real and even com
 ## History
 | Calculator | OS Version | Description |
 |------------|------------|-------------|
-| <b>TI-82</b> | 1.0 | `𝑒^` added |
-| <b>TI-83</b> | 0.01013 | Renamed `𝑒^` to `𝑒^(`
+| <b>TI-82</b> | 1.0 | `e^` added |
+| <b>TI-83</b> | 0.01013 | Renamed `e^` to `𝑒^(`
 
 
