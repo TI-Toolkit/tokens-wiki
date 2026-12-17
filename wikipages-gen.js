@@ -22,12 +22,12 @@ const cleanTokNameForFile = function(tokName, bytes, extraSuffix, isAlias) {
         : (sanitize(tokName) || bytes);
 }
 
-function historyName(name) {
-    // Some renderers may split table cells on pipes even inside inline code blocks...
-    if (name.includes('|')) {
-        return '<code>' + name.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('|', '&#124;') + '</code>';
+function inlineCode(name) {
+    // We have to escape | and ` for some renderers...
+    if (name.includes('|') || name.includes('`')) {
+        return '<code>' + name.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('|', '&#124;').replaceAll('`', '&#96;') + '</code>';
     }
-    return '`' + name.replace(/`/g, '\\`') + '`';
+    return '`' + name + '`';
 }
 
 const tokens = JSON.parse(fs.readFileSync('./output/TI-84_Plus_CE_catalog-tokens.json', 'utf8'));
@@ -75,7 +75,7 @@ for (const [bytes, token] of Object.entries(tokens)) {
     let localizations = '';
     if (bytes !== '0x3F') { // newline...
         for (const [lang, name] of Object.entries(token.localizations)) {
-            localizations += `<li><b>${lang}</b>: \`${name.replace(/`/g, '\\`')}\`</li>`;
+            localizations += `<li><b>${lang}</b>: ${inlineCode(name)}</li>`;
         }
     }
 
@@ -86,7 +86,7 @@ for (const [bytes, token] of Object.entries(tokens)) {
 | Categories    | <ul>${categoriesLinks}</ul> |
 | Localizations | <ul>${localizations}</ul> |
 
-# \`${token.name.replace(/`/g, '\\`')}\`
+# ${inlineCode(token.name)}
 `;
 
     for (const info of token.syntaxes) {
@@ -109,7 +109,7 @@ ${info.comment ? ('<b>Comment</b>:' + info.comment + '\n') : ''}\n`;
 
         page += `
 ## Syntax
-\`${info.syntax.replace(/`/g, '\\`')}\`
+${inlineCode(info.syntax)}
 `;
 
         if (info.arguments && info.arguments.length) {
@@ -229,7 +229,7 @@ code 2
                 // Adjacent XML ranges can differ only in TI-ASCII encoding.
                 if (sinceNameInVer !== untilNameInVer) {
                     // console.log(`renaming detected in ${model}, at version ${sinceVer}: [${untilNameInVer}] => [${sinceNameInVer}]`);
-                    sinceUntilLines.push(`| <b>${model}</b> | ${sinceVer} | Renamed ${historyName(untilNameInVer)} to ${historyName(sinceNameInVer)}`);
+                    sinceUntilLines.push(`| <b>${model}</b> | ${sinceVer} | Renamed ${inlineCode(untilNameInVer)} to ${inlineCode(sinceNameInVer)}`);
                 }
                 delete token.since[model];
                 delete token.until[model];
@@ -242,7 +242,7 @@ code 2
     for (const [which, action] of Object.entries({ since: 'added', until: 'removed' })) {
         for (const [model, ver] of Object.entries(token[which] ?? [])) {
             const [actualVer, nameInVer = token.name] = ver.split('|');
-            sinceUntilLines.push(`| <b>${model}</b> | ${actualVer} | ` + (multipleSinceUntil ? `${historyName(nameInVer)} ` : '') + (multipleSinceUntil ? action : capitalizeFirstLetter(action)) + ' |');
+            sinceUntilLines.push(`| <b>${model}</b> | ${actualVer} | ` + (multipleSinceUntil ? `${inlineCode(nameInVer)} ` : '') + (multipleSinceUntil ? action : capitalizeFirstLetter(action)) + ' |');
         }
     }
 

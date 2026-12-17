@@ -2,9 +2,9 @@
 |---------------|-------|
 | Hex Value     | `$BB9B`|
 | Categories    | <ul><li>[Char](<../categories/Char.md>) > [International](<../categories/Char.md#International>)</li></ul> |
-| Localizations | <ul><li><b>FR</b>: `\``</li></ul> |
+| Localizations | <ul><li><b>FR</b>: <code>&#96;</code></li></ul> |
 
-# `\``
+# <code>&#96;</code>
 
 ## Overview
 
@@ -13,7 +13,7 @@
 <b>Availability</b>: Token available everywhere.
 
 ## Syntax
-`\``
+<code>&#96;</code>
 
 <hr>
 

@@ -2,9 +2,9 @@
 |---------------|-------|
 | Hex Value     | `$BBD5`|
 | Categories    | <ul><li>[Char](<../categories/Char.md>) > [Other](<../categories/Char.md#Other>)</li></ul> |
-| Localizations | <ul><li><b>FR</b>: `\``</li></ul> |
+| Localizations | <ul><li><b>FR</b>: <code>&#96;</code></li></ul> |
 
-# `\``
+# <code>&#96;</code>
 
 ## Overview
 
@@ -12,7 +12,7 @@
 
 
 ## Syntax
-`\``
+<code>&#96;</code>
 
 <hr>
 
