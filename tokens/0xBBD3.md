@@ -41,9 +41,7 @@ code 2
 ## History
 | Calculator | OS Version | Description |
 |------------|------------|-------------|
-| <b>TI-83+</b> | 1.15 | `$` added |
-| <b>TI-84+CE</b> | 5.0.0 | `$` added |
-| <b>TI-84+CE</b> | 5.0.0 | `$` removed |
+| <b>TI-83+</b> | 1.15 | Added |
 
 ## Related Commands
 

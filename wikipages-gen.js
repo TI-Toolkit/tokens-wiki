@@ -21,6 +21,14 @@ const cleanTokNameForFile = function(tokName, bytes, extraSuffix, isAlias) {
         : (sanitize(tokName) || bytes);
 }
 
+function historyName(name) {
+    // Some renderers may split table cells on pipes even inside inline code blocks...
+    if (name.includes('|')) {
+        return '<code>' + name.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('|', '&#124;') + '</code>';
+    }
+    return '`' + name.replace(/`/g, '\\`') + '`';
+}
+
 const tokens = JSON.parse(fs.readFileSync('./output/TI-84_Plus_CE_catalog-tokens.json', 'utf8'));
 
 emptyDir('./output/wikipages/categories');
@@ -195,7 +203,6 @@ code 2
 `;
 
     const sinceUntilLines = [];
-    const multipleSinceUntil = Object.keys(token.since ?? {}).length > 1 || Object.keys(token.until ?? {}).length > 1;
     // handle potential renamings...
     for (let [model, sinceVer] of Object.entries(token.since ?? [])) {
         let untilVer = token.until && token.until[model];
@@ -203,19 +210,24 @@ code 2
             let sinceNameInVer, untilNameInVer;
             [sinceVer, sinceNameInVer = token.name] = sinceVer.split('|');
             [untilVer, untilNameInVer = token.name] = untilVer.split('|');
-            if (sinceVer === untilVer && sinceNameInVer !== untilNameInVer) {
-                // console.log(`renaming detected in ${model}, at version ${sinceVer}: [${untilNameInVer}] => [${sinceNameInVer}]`);
-                sinceUntilLines.push(`| <b>${model}</b> | ${sinceVer} | Renamed \`${untilNameInVer.replace(/`/g, '\\`')}\` to \`${sinceNameInVer.replace(/`/g, '\\`')}\``);
+            if (sinceVer === untilVer) {
+                // Adjacent XML ranges can differ only in TI-ASCII encoding.
+                if (sinceNameInVer !== untilNameInVer) {
+                    // console.log(`renaming detected in ${model}, at version ${sinceVer}: [${untilNameInVer}] => [${sinceNameInVer}]`);
+                    sinceUntilLines.push(`| <b>${model}</b> | ${sinceVer} | Renamed ${historyName(untilNameInVer)} to ${historyName(sinceNameInVer)}`);
+                }
                 delete token.since[model];
                 delete token.until[model];
             }
         }
     }
+    const multipleSinceUntil = sinceUntilLines.length > 0 ||
+        Object.keys(token.since ?? {}).length > 1 || Object.keys(token.until ?? {}).length > 1;
     // process each remaining item
     for (const [which, action] of Object.entries({ since: 'added', until: 'removed' })) {
         for (const [model, ver] of Object.entries(token[which] ?? [])) {
             const [actualVer, nameInVer = token.name] = ver.split('|');
-            sinceUntilLines.push(`| <b>${model}</b> | ${actualVer} | ` + (multipleSinceUntil ? `\`${nameInVer.replace(/`/g, '\\`')}\` ` : '') + (multipleSinceUntil ? action : capitalizeFirstLetter(action)) + ' |');
+            sinceUntilLines.push(`| <b>${model}</b> | ${actualVer} | ` + (multipleSinceUntil ? `${historyName(nameInVer)} ` : '') + (multipleSinceUntil ? action : capitalizeFirstLetter(action)) + ' |');
         }
     }
 
